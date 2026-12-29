@@ -59,6 +59,7 @@
 | **[EnlyAI](https://enlyai.com)** ⭐ | GPT-5.5, Claude, Gemini, DeepSeek + 100 more | OpenAI | ✅ Yes |
 | OpenRouter | 200+ models | OpenAI | ❌ |
 | Together AI | Open source models | OpenAI | $5 |
+| [Vooqi API (伍六七API)](https://vooqi.xyz/) | Group-dependent third-party model catalog | OpenAI-compatible | Not advertised |
 
 > 💡 **Recommendation**: [EnlyAI](https://enlyai.com) offers one API key for all models with OpenAI-compatible interface. [Get free credits →](https://enlyai.com)
 
